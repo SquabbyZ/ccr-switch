@@ -1,0 +1,55 @@
+{
+  "files": {
+    "frontend": {
+      "owner": "frontend-dev",
+      "patterns": [
+        "src/**/*.{ts,tsx}",
+        "*.config.{js,ts}",
+        "*.json (except Cargo)",
+        "*.css"
+      ]
+    },
+    "tauri": {
+      "owner": "tauri-dev",
+      "patterns": [
+        "src-tauri/**/*.{rs,toml,json}"
+      ]
+    },
+    "docs": {
+      "owner": "shared",
+      "patterns": [
+        "README.md",
+        "docs/**/*",
+        ".peaks/**/*"
+      ]
+    }
+  },
+  "agents": {
+    "frontend-dev": {
+      "model": "sonnet",
+      "responsibilities": [
+        "React components",
+        "Tailwind styling",
+        "UI/UX implementation",
+        "State management"
+      ]
+    },
+    "tauri-dev": {
+      "model": "opus",
+      "responsibilities": [
+        "Rust backend",
+        "Tauri commands",
+        "System integration",
+        "Security features"
+      ]
+    },
+    "shared": {
+      "model": "haiku",
+      "responsibilities": [
+        "Documentation",
+        "Configuration",
+        "Project setup"
+      ]
+    }
+  }
+}

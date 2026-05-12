@@ -1,0 +1,72 @@
+{
+  "project": "ccr-desktop",
+  "total_tasks": 24,
+  "waves": [
+    {
+      "wave": 1,
+      "name": "Foundation",
+      "tasks": [
+        "Initialize Tauri + React + Vite project",
+        "Configure Tailwind CSS with cyberpunk theme",
+        "Set up shadcn/ui components",
+        "Create base layout (sidebar + content)",
+        "Implement Tauri commands scaffold"
+      ]
+    },
+    {
+      "wave": 2,
+      "name": "Core UI",
+      "tasks": [
+        "Build sidebar navigation",
+        "Create Provider list/grid view",
+        "Implement Provider form modal",
+        "Build Router configuration panel",
+        "Create Preset management UI"
+      ]
+    },
+    {
+      "wave": 3,
+      "name": "Backend Integration",
+      "tasks": [
+        "Implement Config Manager commands",
+        "Build Crypto Vault for API keys",
+        "Implement Proxy Controller",
+        "Connect UI to Tauri commands",
+        "Add React Query integration"
+      ]
+    },
+    {
+      "wave": 4,
+      "name": "System Integration",
+      "tasks": [
+        "Implement system tray",
+        "Add quick model switch menu",
+        "Build server status indicator",
+        "Implement auto-start settings",
+        "Add window controls"
+      ]
+    },
+    {
+      "wave": 5,
+      "name": "Polish & Quality",
+      "tasks": [
+        "Add animations and transitions",
+        "Implement toast notifications",
+        "Create first-run wizard",
+        "Add error handling",
+        "Build settings panel"
+      ]
+    },
+    {
+      "wave": 6,
+      "name": "Final Verification",
+      "tasks": [
+        "Build and test application",
+        "Verify all features work",
+        "Code review",
+        "Security audit",
+        "Create release artifacts"
+      ]
+    }
+  ]
+}
